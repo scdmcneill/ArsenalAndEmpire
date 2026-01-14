@@ -1,4 +1,19 @@
-﻿  UnitType.cpp
-  ArsenalAndEmpire.vcxproj -> C:\code\ArsenalAndEmpire\x64\Debug\ArsenalAndEmpire.exe
-  'pwsh.exe' is not recognized as an internal or external command,
-  operable program or batch file.
+﻿  Attack.cpp
+  UnitName.cpp
+C:\code\ArsenalAndEmpire\UnitName.cpp(12,2): error C2065: 'UnitTypes': undeclared identifier
+C:\code\ArsenalAndEmpire\UnitName.cpp(12,12): error C2146: syntax error: missing ';' before identifier 'currentType'
+C:\code\ArsenalAndEmpire\UnitName.cpp(12,12): error C2065: 'currentType': undeclared identifier
+C:\code\ArsenalAndEmpire\UnitName.cpp(12,31): error C2039: 'getUnitType': is not a member of 'UnitType'
+      C:\code\ArsenalAndEmpire\UnitType.h(24,7):
+      see declaration of 'UnitType'
+  
+C:\code\ArsenalAndEmpire\UnitName.cpp(13,48): error C2065: 'currentType': undeclared identifier
+C:\code\ArsenalAndEmpire\UnitName.cpp(13,31): error C3861: 'unitTypeToString': identifier not found
+C:\code\ArsenalAndEmpire\UnitName.cpp(15,2): error C2146: syntax error: missing ';' before identifier 'unitName'
+C:\code\ArsenalAndEmpire\UnitName.cpp(44,44): error C2039: 'getUnitType': is not a member of 'UnitType'
+      C:\code\ArsenalAndEmpire\UnitType.h(24,7):
+      see declaration of 'UnitType'
+  
+C:\code\ArsenalAndEmpire\UnitName.cpp(44,21): error C3861: 'unitTypesToString': identifier not found
+  UnitType.cpp
+  Generating Code...

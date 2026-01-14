@@ -127,22 +127,19 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Battalion.cpp" />
-    <ClCompile Include="Division.cpp" />
+    <ClCompile Include="Attack.cpp" />
     <ClCompile Include="main.cpp" />
-    <ClCompile Include="Military.cpp" />
     <ClCompile Include="Position.cpp" />
     <ClCompile Include="RNG.cpp" />
+    <ClCompile Include="Unit.cpp" />
     <ClCompile Include="UnitName.cpp" />
     <ClCompile Include="UnitType.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Attack.h" />
-    <ClInclude Include="Battalion.h" />
-    <ClInclude Include="Military.h" />
     <ClInclude Include="Position.h" />
     <ClInclude Include="RNG.h" />
-    <ClInclude Include="Division.h" />
+    <ClInclude Include="Unit.h" />
     <ClInclude Include="UnitName.h" />
     <ClInclude Include="UnitType.h" />
   </ItemGroup>
