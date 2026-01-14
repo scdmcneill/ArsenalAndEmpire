@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ArsenalAndEmpire.vcxproj" Id="d74c59ae-f08a-4d62-92cb-ab05778d149b" />
+</Solution>
